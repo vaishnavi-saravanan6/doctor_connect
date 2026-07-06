@@ -1,0 +1,14 @@
+{% extends 'core/base.html' %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-8 text-center">
+        <h1>Welcome to Doctor Connect</h1>
+        {% if user.is_authenticated %}
+            <p class="lead">You are logged in as <strong>{{ user.username }}</strong>.</p>
+        {% else %}
+            <p class="lead">Please <a href="/login/">login</a> or <a href="/signup/">sign up</a> to continue.</p>
+        {% endif %}
+    </div>
+</div>
+{% endblock %} 
